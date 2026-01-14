@@ -1,6 +1,6 @@
 # LEVANTAMENTO DA LEGISLAÇÃO DE ARMAS, TIRO ESPORTIVO E CAC NO BRASIL
 
-Este documento apresenta um levantamento técnico, organizado e atualizado da legislação brasileira vigente sobre armas de fogo, tiro esportivo e a categoria de Colecionadores, Atiradores e Caçadores (CAC). O material baseia-se exclusivamente em fontes oficiais do governo federal.
+Este documento apresenta um levantamento técnico, organizado e atualizado da legislação brasileira vigente sobre armas de fogo, tiro esportivo e a categoria de Colecionadores, Atiradores e Caçadores (CAC). O material baseia-se exclusivamente em fontes oficiais do governo federal, confederações e federações esportivas.
 
 ---
 
@@ -49,101 +49,90 @@ Este documento apresenta um levantamento técnico, organizado e atualizado da le
 
 ---
 
-## 3) POSSE DE ARMA DE FOGO
+## 3) MODALIDADES E CATEGORIAS DE TIRO ESPORTIVO
+
+O tiro esportivo no Brasil é regido principalmente pela **CBTE** (Tiro Olímpico e Nacional) e pela **CBTP** (Tiro Prático/IPSC).
+
+### Tiro Olímpico e ISSF (CBTE)
+As modalidades seguem os padrões da *International Shooting Sport Federation* (ISSF):
+*   **Carabina:** Inclui Carabina de Ar (10m), Carabina 3 Posições (50m) e Carabina Deitado. Exige extrema precisão e controle respiratório.
+*   **Pistola:** Inclui Pistola de Ar (10m), Pistola de Tiro Rápido (25m) e Pistola 25m (Feminino).
+*   **Tiro ao Prato (Shotgun):** Trap (Fossa Olímpica) e Skeet. Os atletas disparam contra pratos de argila lançados em trajetórias variadas.
+
+### Tiro Prático - IPSC (CBTP)
+Focado em precisão, potência e velocidade (DVC - *Diligentia, Vis, Celeritas*):
+*   **Handgun:** Divisões como *Standard*, *Production*, *Open*, *Classic* e *Revolver*. As armas variam de pistolas originais de fábrica a modelos altamente customizados com miras eletrônicas.
+*   **CCP (Carabina de Calibre de Pistola):** Utiliza carabinas em calibres como 9mm ou .40 S&W em pistas dinâmicas.
+*   **Shotgun e Rifle:** Provas dinâmicas com espingardas e fuzis de precisão.
+
+### Categorias de Atletas
+Os atletas são divididos para garantir equidade competitiva:
+*   **Overall:** Classificação geral.
+*   **Lady:** Categoria feminina.
+*   **Junior / Super Junior:** Atletas jovens (com autorização judicial e acompanhamento).
+*   **Senior / Super Senior / Super Super Senior:** Divisões por faixas etárias acima de 50, 60 e 70 anos.
+
+---
+
+## 4) CAÇA EXCEPCIONAL E MANEJO (IBAMA)
+
+No Brasil, a caça esportiva é proibida, sendo permitida apenas a **Caça Excepcional para Controle de Espécies Invasoras**, especificamente o Javali (*Sus scrofa*).
+
+### Regras de Manejo
+*   **Órgão Regulador:** IBAMA (Instrução Normativa nº 03/2013 e alterações).
+*   **SIMAF:** O controlador deve estar inscrito no Cadastro Técnico Federal (CTF) e registrar cada ação de manejo no Sistema Integrado de Manejo de Fauna (SIMAF).
+*   **Armamento:** O caçador excepcional deve possuir CR no Exército e apostilar a arma para a atividade de caça.
+*   **Proibições:** É proibida a comercialização de produtos e subprodutos resultantes do abate (carne, couro, etc.).
+
+---
+
+## 5) POSSE E PORTE DE ARMA DE FOGO
 
 ### Regras de Posse (Uso Permitido)
 *   **Quem pode:** Cidadãos que comprovem efetiva necessidade, idoneidade, ocupação lícita e aptidão técnica/psicológica.
 *   **Onde é válida:** Exclusivamente no interior da residência ou domicílio, ou dependência destes, ou no local de trabalho (se for o titular ou responsável legal).
 *   **Documentação:** Certificado de Registro de Arma de Fogo (CRAF) expedido pela Polícia Federal (Sinarm).
-*   **Limitação:** Limite de até 2 armas de uso permitido para defesa pessoal, com comprovação de necessidade.
+
+### Regras de Porte
+*   **Diferença:** A posse é para manter a arma em local fixo; o porte permite o deslocamento com a arma pronta para uso.
+*   **Solicitação:** Autorização excepcional da Polícia Federal, exigindo demonstração de risco real ou atividade profissional de risco.
 
 ---
 
-## 4) PORTE DE ARMA DE FOGO
+## 6) REGISTRO, CONTROLE E TRANSPORTE
 
-### Diferença entre Posse e Porte
-*   **Posse:** Direito de manter a arma em casa ou no trabalho.
-*   **Porte:** Direito de circular com a arma (condução ostensiva ou velada).
+### Sistemas de Controle
+*   **SINARM (PF):** Armas de defesa pessoal e segurança privada.
+*   **SIGMA (Exército):** Armas de CACs e militares.
 
-### Regras e Limitações
-*   **Solicitação:** Autorização excepcional da Polícia Federal, exigindo demonstração de risco à integridade física ou atividade profissional de risco.
-*   **Validade:** Territorialmente limitada e com prazo de validade definido no documento de porte.
-*   **Proibições:** É vedado o porte de arma em estado de embriaguez ou sob efeito de substâncias químicas/alucinógenas.
-
----
-
-## 5) REGISTRO E CONTROLE
-
-### SINARM (Sistema Nacional de Armas)
-*   **Órgão:** Polícia Federal
-*   **Escopo:** Armas de uso permitido pertencentes a cidadãos comuns, empresas de segurança privada e órgãos civis.
-
-### SIGMA (Sistema de Gerenciamento Militar de Armas)
-*   **Órgão:** Exército Brasileiro
-*   **Escopo:** Armas de uso restrito, acervos de CAC, armas de militares e de instituições militares.
+### Transporte e Guia de Tráfego (GT)
+*   **Regra Geral:** Armas de CAC devem ser transportadas **desmuniciadas**, acondicionadas em estojos e acompanhadas de GT e CRAF.
+*   **Trajeto:** Deve haver nexo causal entre o local de guarda e o local de destino (clube, competição ou manutenção).
 
 ---
 
-## 6) TRANSPORTE DE ARMAS E MUNIÇÕES
+## FAQ – DÚVIDAS FREQUENTES (FUNDAMENTAÇÃO LEGAL)
 
-### Guia de Tráfego (GT)
-*   **Regra:** O transporte de armas de fogo de CAC deve ser acompanhado obrigatoriamente da Guia de Tráfego.
-*   **Condição:** A arma deve ser transportada **desmuniciada** e acondicionada em recipiente próprio, separada da munição, exceto nos casos específicos previstos em lei para segurança do acervo em deslocamento.
-*   **Trajeto:** O deslocamento deve ser entre o local de guarda e o local de treinamento/competição ou manutenção.
-
----
-
-## 7) CLUBES E ENTIDADES DE TIRO
-
-### Requisitos Legais
-*   **Distanciamento:** Decretos recentes estabelecem critérios de distanciamento de instituições de ensino para novas entidades.
-*   **Horário de Funcionamento:** Restrições de horário podem ser aplicadas conforme legislação municipal e normas do Exército.
-*   **Fiscalização:** Sujeitos à fiscalização permanente do Exército Brasileiro (SisFPC) e, em aspectos específicos, da Polícia Federal.
-
----
-
-## FAQ – DÚVIDAS FREQUENTES
-
-1.  **Qual a idade mínima para ter uma arma no Brasil?**
-    *   25 anos, conforme o Art. 28 da Lei nº 10.826/2003.
-2.  **O que é o CRAF?**
-    *   Certificado de Registro de Arma de Fogo, documento que comprova o registro legal da arma.
-3.  **CAC pode andar com a arma municiada no carro?**
-    *   Não. O Decreto nº 11.615/2023 e a Portaria nº 166-COLOG determinam o transporte desmuniciado.
-4.  **Qual a validade do registro de arma (CRAF)?**
-    *   Atualmente, a validade é de 3 a 5 anos, dependendo da categoria, conforme o Decreto nº 11.615/2023.
-5.  **Posso emprestar minha arma para um amigo no clube de tiro?**
-    *   Apenas sob supervisão e nas dependências da entidade de tiro autorizada, conforme normas do COLOG.
-6.  **O que acontece se eu for pego com arma sem registro?**
-    *   Configura crime de posse ou porte ilegal, com penas de detenção ou reclusão (Arts. 12 e 14 da Lei 10.826).
-7.  **Como comprovo "efetiva necessidade" para posse?**
-    *   Através de declaração fundamentada à Polícia Federal, sujeita a análise discricionária.
-8.  **Quantas munições posso comprar por ano?**
-    *   Os limites são definidos pelo Decreto nº 11.615/2023 e variam conforme o nível do atirador.
-9.  **O que é arma de uso permitido?**
-    *   Armas cujas características (calibre, energia) são autorizadas para o cidadão comum.
-10. **O que é arma de uso restrito?**
-    *   Armas de maior poder ofensivo, autorizadas apenas para forças de segurança e CACs em níveis superiores.
-11. **Posso ter arma em casa sem ser CAC?**
-    *   Sim, através do registro no Sinarm (Polícia Federal) para defesa pessoal.
-12. **O que é o CR?**
-    *   Certificado de Registro emitido pelo Exército para quem deseja ser CAC.
-13. **Clubes de tiro podem funcionar 24h?**
-    *   Depende do alvará municipal e das restrições impostas pelo Decreto nº 11.615/2023.
-14. **Posso herdar uma arma de fogo?**
-    *   Sim, mas o herdeiro deve regularizar a transferência ou entregar a arma à PF, conforme o Art. 67 do Decreto 11.615.
-15. **O porte de trânsito ainda existe?**
-    *   Sim, mas restrito ao transporte desmuniciado com Guia de Tráfego.
-16. **Onde consulto se uma portaria do Exército está vigente?**
-    *   No portal oficial do Comando Logístico (COLOG) ou no site da SGEx.
-17. **O que é o Sinarm?**
-    *   Sistema Nacional de Armas, gerido pela Polícia Federal.
-18. **O que é o Sigma?**
-    *   Sistema de Gerenciamento Militar de Armas, gerido pelo Exército.
-19. **Posso perder meu CR se não for ao clube?**
-    *   Sim, a falta de comprovação de habitualidade pode levar ao cancelamento do registro.
-20. **Armas de pressão (airsoft) precisam de registro?**
-    *   Não necessitam de CR para compra, mas devem ter nota fiscal e ponta laranja/vermelha.
+1.  **O que é necessário para ser confederado à CBTP?**
+    *   O processo é feito via internet no site da CBTP. É necessário estar filiado a um clube e a uma federação estadual, respeitando a hierarquia esportiva.
+2.  **Posso participar de provas nacionais sem estar filiado à Confederação?**
+    *   Não. Para eventos de âmbito nacional, o atleta deve ser matriculado na Confederação (CBTE ou CBTP) como representante de sua federação estadual.
+3.  **Qual a diferença entre Divisão e Categoria no IPSC?**
+    *   **Divisão** refere-se ao tipo de equipamento/arma (ex: *Standard* vs *Open*). **Categoria** refere-se ao perfil do atleta (ex: *Lady*, *Senior*).
+4.  **O manejo de javali pode ser feito com cães?**
+    *   Sim, desde que respeitadas as normas de bem-estar animal e as restrições da IN 03/2013 do IBAMA.
+5.  **Atirador Nível 1 pode comprar arma de uso restrito?**
+    *   Não. Conforme o Decreto nº 11.615/2023, armas de uso restrito são destinadas a atiradores de níveis superiores (Nível 2 e 3) com comprovação de competições.
+6.  **Posso transportar minha arma de CAC para outro estado?**
+    *   Sim, desde que possua a Guia de Tráfego com validade nacional e a arma esteja desmuniciada.
+7.  **O que acontece se eu não cumprir a habitualidade mínima?**
+    *   O atirador pode ser rebaixado de nível ou ter o seu Certificado de Registro (CR) cancelado pelo Exército por falta de atividade desportiva.
+8.  **Armas de pressão (Airsoft/Paintball) precisam de Guia de Tráfego?**
+    *   Não para o transporte comum, mas devem estar acompanhadas de nota fiscal e possuir a extremidade colorida (laranja ou vermelho).
+9.  **Posso utilizar minha arma de defesa pessoal (Sinarm) no clube de tiro?**
+    *   Sim, para treinamento, desde que possua a guia de trânsito específica emitida pela Polícia Federal.
+10. **Como renovo meu CR de CAC?**
+    *   O processo deve ser iniciado via SisGCorp (Exército) antes do vencimento, apresentando todas as certidões e laudos atualizados.
 
 ---
-**Nota:** Este levantamento reflete a legislação vigente em 09 de janeiro de 2026. Em caso de dúvidas específicas, consulte sempre um profissional jurídico ou os órgãos oficiais (PF/Exército).
+**Nota:** Este levantamento reflete a legislação e normas esportivas vigentes em 13 de janeiro de 2026. Consulte sempre os portais da [CBTE](https://www.cbte.org.br), [CBTP](https://www.cbtp.org.br) e [IBAMA](https://www.gov.br/ibama) para atualizações em tempo real.
